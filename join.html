@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join a crew · C·REW</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#0b0b0c;--muted:#6b6b70;--line:#e6e6e8;--accent:#E0244A}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f4f4f5;--muted:#9a9aa0;--line:#232326;--accent:#FF5C77}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 16px 80px}
+.brand{font-weight:800;letter-spacing:3px;font-size:20px;text-decoration:none;color:var(--fg)}.brand span{color:var(--accent)}
+h1{font-size:32px;line-height:1.2;margin:32px 0 4px}h2{font-size:20px;margin:36px 0 8px}
+.muted{color:var(--muted)}ul{padding-left:20px}li{margin:4px 0}a{color:var(--accent)}
+nav{display:flex;gap:20px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:15px}
+</style></head><body><main>
+<a class="brand" href="index.html">C<span>·</span>REW</a>
+<h1>You're invited to a crew</h1>
+<p>Train together on C·REW: see when your crew trains, keep a crew streak and post a daily Crew Drop.</p>
+<p class="muted">Your invite code</p>
+<p id="code" style="font-size:40px;font-weight:700;letter-spacing:6px;margin:0">—</p>
+<p><a id="open" href="#" style="display:inline-block;margin-top:16px;padding:14px 24px;border-radius:999px;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:600">Open in Crew</a></p>
+<h2>Don't have Crew yet?</h2>
+<p>Install Crew, sign in, then go to the Crew tab → Join with a code and type the code above.</p>
+<script>
+var c=(new URLSearchParams(location.search).get('c')||'').replace(/[^A-Za-z0-9]/g,'').slice(0,12).toUpperCase();
+document.getElementById('code').textContent=c||'—';
+document.getElementById('open').href=c?'fitfriends://join/'+c:'#';
+</script>
+<nav><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="index.html">Support</a></nav>
+</main></body></html>
